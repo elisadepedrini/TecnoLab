@@ -1,0 +1,44 @@
+export default function Navbar() {
+
+    return (
+        <>
+            <nav className="navbar navbar-expand-lg">
+                <div className="container-fluid">
+                    <div className="d-flex flex-column text-center ps-4">
+                        <a className="navbar-brand headline-sm c-text" href="#">TECNOLAB</a>
+                        <a className="navbar-brand body-sm c-volt" href="#">ELETTROTECNICA DINAMICA</a>
+                    </div>
+                    
+                    <div className="collapse navbar-collapse align-items-center">
+                        <ul className="navbar-nav mx-auto mb-2 mb-lg-0">
+                            <li className="nav-item">
+                                <a className="nav-link c-text-p" href="#">SERVIZI</a>
+                            </li>
+                            <li className="nav-item">
+                                <a className="nav-link c-text-p" href="#">IMPIANTI SMART</a>
+                            </li>
+                            <li className="nav-item">
+                                <a className="nav-link c-text-p" href="#">FOTOVOLTAICO</a>
+                            </li>
+                            <li className="nav-item">
+                                <a className="nav-link c-text-p" href="#">EMERGENZE H24</a>
+                            </li>
+                            <li className="nav-item">
+                                <a className="nav-link c-text-p" href="#">CHI SIAMO</a>
+                            </li>
+                            <li className="nav-item">
+                                <a className="nav-link c-text-p" href="#">CONTATTI</a>
+                            </li>
+                        </ul>
+
+                        <div className="d-flex align-items-center gap-3 pe-4">
+                            <span className="badge bg-badge c-text-p">24/7 PRONTO INTERVENTO</span>
+
+                            <button className="btn bg-circuit body-md border-0" style={{fontWeight: '600'}}>RICHIEDI PREVENTIVO</button>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </>
+    )
+}
