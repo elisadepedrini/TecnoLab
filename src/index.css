@@ -1,0 +1,69 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg);
+}
+
+:root {
+  --bg: #0A0D14;
+  --carbon-1: #121620;
+  --carbon-2: #191B23;
+  --bg-badge-2: #272A32;
+  --volt: #FFE600;
+  --plasma: #FF6B00;
+  --crimson: #FF1E44;
+  --violet: #370D12;
+  --text: #F8FAFC;
+  --text-p: #CDC7AA;
+  --text-muted: #94A3B8;
+  --circuit-gradient: linear-gradient(135deg, #FFE600 0%, #FF6B00 55%, #FF1E44 100%);
+  --radius: 4px;
+  --radius-card: 8px;
+  --font-display: 'Syne', sans-serif;
+  --font-body: 'Space Grotesk', sans-serif;
+}
+
+/* Sfondi */
+.bg-base     { background-color: var(--bg); }
+.bg-carbon1  { background-color: var(--carbon-1); }
+.bg-carbon2  { background-color: var(--carbon-2); }
+.bg-circuit  { background: var(--circuit-gradient); }
+.bg-badge    { background-color: var(--violet); }
+.bg-badge2   { background-color: var(--bg-badge-2); }
+
+/* testo */
+.c-text   { color: var(--text); }
+.c-text-p { color: var(--text-p); }
+.c-muted  { color: var(--text-muted); }
+.c-volt   { color: var(--volt); }
+.c-plasma { color: var(--plasma); }
+.c-crimson{ color: var(--crimson); }
+
+/* bordi */
+.bd-volt   { border: 1px solid var(--volt); }
+.bd-plasma { border: 1px solid var(--plasma); }
+
+/* gradiente sul testo */
+.text-circuit {
+  background: var(--circuit-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+
+.headline-display { font: 800 4.5rem/4.75rem var(--font-display); letter-spacing: -0.04em; }
+.headline-lg      { font: 700 3rem/3.5rem var(--font-display);   letter-spacing: -0.03em; }
+.headline-md      { font: 700 2rem/2.5rem var(--font-display);   letter-spacing: -0.02em; }
+.headline-sm      { font: 600 1.375rem/1.75rem var(--font-display); letter-spacing: -0.01em; }
+.headline-xs      { font: 500 0.95rem/0.105rem var(--font-display); letter-spacing: -0.005em;}
+
+.body-lg { font: 400 1.125rem/1.75rem var(--font-body); }
+.body-md { font: 400 1rem/1.6rem var(--font-body); }
+.body-sm { font: 400 0.875rem/1.35rem var(--font-body); letter-spacing: 0.01em; }
+
+.label    { font-family: var(--font-body); font-weight: 600; text-transform: uppercase; }
+.label-lg { font-size: 0.875rem; letter-spacing: 0.08em; }
+.label-md { font-size: 0.75rem;  letter-spacing: 0.1em; }
+.label-sm { font-size: 0.6875rem; letter-spacing: 0.12em; font-weight: 700; }
