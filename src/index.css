@@ -14,6 +14,7 @@ body {
   --plasma: #FF6B00;
   --crimson: #FF1E44;
   --violet: #370D12;
+  --rose: #FFB0A9;
   --text: #F8FAFC;
   --text-p: #CDC7AA;
   --text-muted: #94A3B8;
@@ -29,8 +30,8 @@ body {
 .bg-carbon1  { background-color: var(--carbon-1); }
 .bg-carbon2  { background-color: var(--carbon-2); }
 .bg-circuit  { background: var(--circuit-gradient); }
-.bg-badge    { background-color: var(--violet); }
 .bg-badge2   { background-color: var(--bg-badge-2); }
+.bg-rose     { background-color: var(--rose); }
 
 /* testo */
 .c-text   { color: var(--text); }
@@ -62,6 +63,7 @@ body {
 .body-lg { font: 400 1.125rem/1.75rem var(--font-body); }
 .body-md { font: 400 1rem/1.6rem var(--font-body); }
 .body-sm { font: 400 0.875rem/1.35rem var(--font-body); letter-spacing: 0.01em; }
+.body-xs { font: 400 0.75rem/0.85rem var(--font-body); }
 
 .label    { font-family: var(--font-body); font-weight: 600; text-transform: uppercase; }
 .label-lg { font-size: 0.875rem; letter-spacing: 0.08em; }

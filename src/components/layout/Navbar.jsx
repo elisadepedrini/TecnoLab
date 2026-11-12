@@ -1,3 +1,6 @@
+import Badge from "../ui/Badge";
+import Button from "../ui/Button";
+
 export default function Navbar() {
 
     return (
@@ -32,9 +35,14 @@ export default function Navbar() {
                         </ul>
 
                         <div className="d-flex align-items-center gap-3 pe-4">
-                            <span className="badge bg-badge c-text-p">24/7 PRONTO INTERVENTO</span>
+                            <Badge 
+                            children = '24/7 PRONTO INTERVENTO'
+                            bg = 'violet'
+                            color = 'var(--rose)'
+                            dot
+                            />
 
-                            <button className="btn bg-circuit body-md border-0" style={{fontWeight: '600'}}>RICHIEDI PREVENTIVO</button>
+                            <Button children= 'RICHIEDI PREVENTIVO'/>
                         </div>
                     </div>
                 </div>

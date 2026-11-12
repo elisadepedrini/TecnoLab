@@ -1,4 +1,5 @@
 import { Zap } from 'lucide-react'
+import Tag from '../ui/Tag'
 
 export default function Footer() {
 
@@ -11,9 +12,9 @@ export default function Footer() {
                     <h3 className="headline-sm c-text">TECNOLAB</h3>
                     <p className="body-sm c-text-p">Ingegneria elettrotecnica d'avanguardia, domotica KNX integrata, impianti industriali certificati e transizione fotovoltaica avanzata. Precisione ed eccellenza energetica 2026.</p>
                     <div className="container-fluid d-flex flex-wrap gap-2 w-30 c-text-p">
-                        <span className="badge body-sm bg-badge2">DM 37/08 LETT. A, B, C</span>
-                        <span className="badge body-sm bg-badge2">ISO 9001:2015</span>
-                        <span className="badge body-sm c-volt bg-badge2">ALTA TENSIONE CEI 11-27</span>
+                        <Tag>37/08 LETT. A, B, C</Tag>
+                        <Tag>ISO 9001:2015</Tag>
+                        <Tag color = '#FFE600'>ALTA TENSIONE CEI 11-27</Tag>
                     </div>
                 </div>
 
