@@ -69,3 +69,24 @@ body {
 .label-lg { font-size: 0.875rem; letter-spacing: 0.08em; }
 .label-md { font-size: 0.75rem;  letter-spacing: 0.1em; }
 .label-sm { font-size: 0.6875rem; letter-spacing: 0.12em; font-weight: 700; }
+
+
+
+/* Hero */
+.hero {
+  background:
+  linear-gradient(to bottom, transparent 60%, var(--bg) 100%),
+  linear-gradient(to right, var(--carbon-2), #5A3D14, #1D131A);
+
+  min-height: 30rem;
+  
+}
+
+.title-circuit {
+  background: linear-gradient(90deg, #FFE600 0%, #FF6B00 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  width: fit-content;
+ 
+}
