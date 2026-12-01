@@ -37,6 +37,9 @@ colori: usa le variabili e le classi esistenti.
 ## Effetti
 - Niente box-shadow classiche: glow giallo/arancio sugli hover
   (`0 0 24px rgba(255,229,0,0.4)`), bordi sottili `rgba(255,229,0,0.08)`.
+- Hover dei bottoni (classi `.cta-*` in `index.css`): `circuit` glow giallo, `rose` glow rosa,
+  `dark` bordo interno volt e testo volt. I colori dei bottoni si passano a Bootstrap con le
+  variabili `--bs-btn-*`, non con le classi `bg-*` (Bootstrap le sovrascrive in hover).
 - Card "glass": classe `.glass` (sfondo `rgba(25,27,35,0.65)` + `backdrop-filter: blur(16px)`,
   bordo sottile volt, raggio `--radius-card`).
 - Animazioni: pallino pulsante, contatori che salgono, linee "circuito" con dash animati.

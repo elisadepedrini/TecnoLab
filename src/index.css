@@ -127,3 +127,45 @@ body {
   letter-spacing: 0;
   margin-left: 0.15em;
 }
+
+
+/* Bottoni: colori passati a Bootstrap tramite le sue variabili, hover con glow */
+.cta {
+  --bs-btn-focus-box-shadow: 0 0 0 2px var(--volt);
+  transition: box-shadow 0.2s ease, color 0.2s ease;
+}
+
+.cta-circuit {
+  --bs-btn-color: var(--bg);
+  --bs-btn-hover-color: var(--bg);
+  --bs-btn-active-color: var(--bg);
+  background-image: var(--circuit-gradient);
+}
+.cta-circuit:hover,
+.cta-circuit:active { box-shadow: 0 0 24px rgba(255, 229, 0, 0.4); }
+
+.cta-dark {
+  --bs-btn-bg: var(--bg-badge-2);
+  --bs-btn-hover-bg: var(--bg-badge-2);
+  --bs-btn-active-bg: var(--bg-badge-2);
+  --bs-btn-color: var(--text);
+  --bs-btn-hover-color: var(--volt);
+  --bs-btn-active-color: var(--volt);
+}
+.cta-dark:hover,
+.cta-dark:active { box-shadow: inset 0 0 0 1px rgba(255, 229, 0, 0.4); }
+
+.cta-rose {
+  --bs-btn-bg: var(--rose);
+  --bs-btn-hover-bg: var(--rose);
+  --bs-btn-active-bg: var(--rose);
+  --bs-btn-color: var(--violet);
+  --bs-btn-hover-color: var(--violet);
+  --bs-btn-active-color: var(--violet);
+}
+.cta-rose:hover,
+.cta-rose:active { box-shadow: 0 0 24px rgba(255, 180, 171, 0.45); }
+
+@media (prefers-reduced-motion: reduce) {
+  .cta { transition: none; }
+}

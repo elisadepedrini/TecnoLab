@@ -8,9 +8,9 @@ export default function Button({
 }) {
 
     const variants = {
-        circuit: 'bg-circuit',
-        dark: 'bg-badge2 c-text',
-        rose: 'bg-rose'
+        circuit: 'cta-circuit',
+        dark: 'cta-dark',
+        rose: 'cta-rose'
     }
 
     const sizes = {
@@ -18,7 +18,7 @@ export default function Button({
         sm: 'label label-sm px-3 py-2'
     }
 
-    const classes = `btn rounded-1 border-0 ${variants[variant]} ${sizes[size]} ${className}`;
+    const classes = `btn cta rounded-1 border-0 ${variants[variant]} ${sizes[size]} ${className}`;
     const style = { fontWeight: '600' };
 
     if (href) {
