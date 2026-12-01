@@ -1,4 +1,4 @@
-# TecnoLab - Sito Vetrina per portfolio (azienda fittizia)
+# TecnoLab - Sito Vetrina (azienda fittizia)
 
 Link Live Demo: [Vercel]
 
@@ -23,11 +23,10 @@ L'obiettivo è sperimentare e migliorare le mie competenze in React e JS, dando 
  - **Bootstrap 5** per griglia e utility di layout, affiancato da CSS personalizzato
  - **Lucide React** per le icone
 
-
+** Ancora da completare **
 
 ## Contatti
 
 Elisa De Pedrini
-Portfolio GitHub: https://github.com/elisadepedrini?tab=repositories
 Linkedin: www.linkedin.com/in/elisa-de-pedrini-3116402a0
 Email: elisa.depedrini@gmail.com
