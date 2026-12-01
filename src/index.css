@@ -103,3 +103,27 @@ body {
   border: 1px solid rgba(255, 229, 0, 0.08);
   border-radius: var(--radius-card);
 }
+
+
+/* MetricsStrip: il numero scala con la larghezza della card e non esce mai */
+.metric-card {
+  container-type: inline-size;
+  border-radius: var(--radius-card);
+}
+
+.metric-value {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: min(5rem, 20cqi);
+  line-height: 1;
+  letter-spacing: -0.04em;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.metric-suffix {
+  font-size: 0.45em;
+  font-weight: 600;
+  letter-spacing: 0;
+  margin-left: 0.15em;
+}

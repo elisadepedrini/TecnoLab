@@ -49,7 +49,12 @@ colori: usa le variabili e le classi esistenti.
 - `Stat`: valore + etichetta statici, prop `value`, `label`, `color` (default `var(--text)`).
 - `InfoTile`: pannello `.glass` con icona, prop `icon`, `label`, `value`, `aside` (slot a destra, es. un `Badge`).
 - `ProgressBar`: barra con riempimento `bg-circuit`, prop `value` (0–100) e `label` (accessibilità).
-- Da fare quando servono: `CheckOption`, `MetricCounter`.
+- `MetricCounter`: card con etichetta, numero che sale da 0 quando entra nello schermo
+  (subito fisso con `prefers-reduced-motion`) e descrizione. Prop `value`, `decimals`,
+  `suffix`, `label`, `description`, `labelColor`, `suffixColor`. Numeri in formato italiano
+  (3.450, 99,8). Il numero (`.metric-value`) scala con la larghezza della card
+  (`min(5rem, 20cqi)`) e non esce mai dalla card.
+- Da fare quando serve: `CheckOption`.
 
 ## Sezioni della pagina
 Navbar, Hero (`#home`), MetricsStrip, Solutions (`#servizi`), Simulator (`#simulatore`),
