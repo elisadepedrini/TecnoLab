@@ -6,19 +6,20 @@ body {
 }
 
 :root {
-  --bg: #0A0D14;
-  --carbon-1: #121620;
-  --carbon-2: #191B23;
+  --bg: #10131A;
+  --bg-deep: #0B0E15;
+  --carbon-1: #191B23;
+  --carbon-2: #1D1F27;
   --bg-badge-2: #272A32;
-  --volt: #FFE600;
-  --plasma: #FF6B00;
-  --crimson: #FF1E44;
-  --violet: #370D12;
-  --rose: #FFB0A9;
-  --text: #F8FAFC;
+  --volt: #FFE500;
+  --plasma: #FE6B00;
+  --rose: #FFB4AB;
+  --peach: #FFB693;
+  --violet: #271917;
+  --text: #FFFFFF;
   --text-p: #CDC7AA;
   --text-muted: #94A3B8;
-  --circuit-gradient: linear-gradient(135deg, #FFE600 0%, #FF6B00 55%, #FF1E44 100%);
+  --circuit-gradient: linear-gradient(135deg, #FFE500 0%, #FE6B00 55%, #FFB693 100%);
   --radius: 4px;
   --radius-card: 8px;
   --font-display: 'Syne', sans-serif;
@@ -39,7 +40,7 @@ body {
 .c-muted  { color: var(--text-muted); }
 .c-volt   { color: var(--volt); }
 .c-plasma { color: var(--plasma); }
-.c-crimson{ color: var(--crimson); }
+.c-peach  { color: var(--peach); }
 
 /* bordi */
 .bd-volt   { border: 1px solid var(--volt); }
@@ -83,7 +84,7 @@ body {
 }
 
 .title-circuit {
-  background: linear-gradient(90deg, #FFE600 0%, #FF6B00 100%);
+  background: linear-gradient(90deg, var(--volt) 0%, var(--plasma) 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;

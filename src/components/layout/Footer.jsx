@@ -14,7 +14,7 @@ export default function Footer() {
                     <div className="container-fluid d-flex flex-wrap gap-2 w-30 c-text-p">
                         <Tag>37/08 LETT. A, B, C</Tag>
                         <Tag>ISO 9001:2015</Tag>
-                        <Tag color = '#FFE600'>ALTA TENSIONE CEI 11-27</Tag>
+                        <Tag color = 'var(--volt)'>ALTA TENSIONE CEI 11-27</Tag>
                     </div>
                 </div>
 
@@ -37,7 +37,7 @@ export default function Footer() {
                     <h4 className="headline-xs c-text pb-2">EMERGENZE & HUB</h4>
                     <div className="card bg-carbon2">
                         <div className="card-body">
-                            <h4 className="card-title body-sm w-4" style={{color: "#FFB693"}}>CENTRALE OPERATIVA H24</h4>
+                            <h4 className="card-title body-sm w-4 c-peach">CENTRALE OPERATIVA H24</h4>
                             <h3 className="headline-sm c-text">800 920 400</h3>
                             <p className="body-sm c-text-p">Intervento prioritario entro 45 min su tutta la rete industriale.</p>
                         </div>

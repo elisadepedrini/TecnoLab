@@ -1,24 +1,32 @@
 # DESIGN.md — TecnoLab
 
 Sito vetrina di un'azienda elettrica fittizia. Stile "Cyber-Industrial":
-sfondi quasi neri, accenti elettrici giallo/arancio/rosso, glow al posto delle ombre.
+sfondi quasi neri, accenti elettrici giallo/arancio/pesca, glow al posto delle ombre.
 **Fonte di verità per colori, font e classi: `src/index.css`.** Non inventare nuovi
 colori: usa le variabili e le classi esistenti.
 
 ## Colori (variabili in :root)
-- Sfondi: `--bg` #0A0D14 (pagina), `--carbon-1` #121620 (navbar/pannelli),
-  `--carbon-2` #191B23 (card), `--bg-badge-2` #272A32 (tag)
-- Accenti: `--volt` #FFE600 (CTA, evidenze), `--plasma` #FF6B00, `--crimson` #FF1E44 (allarmi)
-- Emergenza: `--violet` #370D12 (sfondo), `--rose` #FFB0A9 (testo)
-- Testo: `--text` (titoli), `--text-p` (paragrafi), `--text-muted` (metadati)
-- Gradiente: `--circuit-gradient` (giallo → arancio → rosso). Solo su CTA principale,
+- Sfondi: `--bg` #10131A (pagina), `--bg-deep` #0B0E15 (sezioni più scure),
+  `--carbon-1` #191B23 (navbar/pannelli), `--carbon-2` #1D1F27 (card),
+  `--bg-badge-2` #272A32 (tag e pillole)
+- Accenti: `--volt` #FFE500 (CTA, evidenze), `--plasma` #FE6B00,
+  `--peach` #FFB693 (sopratitoli e label calde)
+- Emergenza: `--violet` #271917 (sfondo), `--rose` #FFB4AB (testo)
+- Testo: `--text` #FFFFFF (titoli), `--text-p` #CDC7AA (paragrafi), `--text-muted` #94A3B8 (metadati)
+- Gradiente: `--circuit-gradient` (giallo → arancio → pesca). Solo su CTA principale,
   parola in evidenza nei titoli, barre di progresso.
+
+## Classi colore
+- Sfondi: `bg-base`, `bg-carbon1`, `bg-carbon2`, `bg-badge2`, `bg-circuit`, `bg-rose`
+- Testo: `c-text`, `c-text-p`, `c-muted`, `c-volt`, `c-plasma`, `c-peach`
+- Bordi: `bd-volt`, `bd-plasma`
 
 ## Tipografia
 - Titoli: Syne. Testo: Space Grotesk.
 - Classi: `headline-display/lg/md/sm/xs`, `body-lg/md/sm/xs`, `label` + `label-lg/md/sm`
   (le label sono sempre MAIUSCOLE).
-- Testo a gradiente: `.title-circuit` (con `width: fit-content` dentro i flex).
+- Testo a gradiente: `.text-circuit` (gradiente completo) e `.title-circuit`
+  (volt → plasma, con `width: fit-content` per la parola in evidenza nei titoli).
 
 ## Forme e spaziature
 - Raggio bottoni/input: `--radius` (4px). Card: `--radius-card` (8px).
@@ -28,13 +36,13 @@ colori: usa le variabili e le classi esistenti.
 
 ## Effetti
 - Niente box-shadow classiche: glow giallo/arancio sugli hover
-  (`0 0 24px rgba(255,230,0,0.4)`), bordi sottili `rgba(255,230,0,0.08)`.
-- Card "glass": sfondo `rgba(18,22,32,0.65)` + `backdrop-filter: blur(16px)`.
+  (`0 0 24px rgba(255,229,0,0.4)`), bordi sottili `rgba(255,229,0,0.08)`.
+- Card "glass": sfondo `rgba(25,27,35,0.65)` + `backdrop-filter: blur(16px)`.
 - Animazioni: pallino pulsante, contatori che salgono, linee "circuito" con dash animati.
   Rispetta sempre `prefers-reduced-motion`.
 
 ## Componenti (src/components/ui)
-- `Button`: variant `primary` (gradiente) e `ghost`.
+- `Button`: varianti `circuit` (gradiente, CTA principale), `dark` (sfondo carbon, azione secondaria), `rose` (sfondo rosa, emergenza).
 - `Badge`: prop `bg`, `color`, `dot`.
 - `Tag`: etichetta tecnica, prop `color`.
 - Da fare quando servono: `CheckOption`, `InfoTile`, `MetricCounter`.
