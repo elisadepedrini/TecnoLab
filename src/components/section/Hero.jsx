@@ -1,6 +1,13 @@
 import lightsHome from '../../assets/lights-home.jpg'
 import Button from '../ui/Button';
+import Stat from '../ui/Stat';
 import { Zap, Play } from 'lucide-react'
+
+const stats = [
+    { value: '0.08 s', label: 'Switch UPS ibrido', color: 'var(--volt)' },
+    { value: '100%', label: 'DM 37/08 Lett. A-G' },
+    { value: '30 Anni', label: 'Garanzia impianti FV', color: 'var(--peach)' },
+];
 
 export default function Hero() {
 
@@ -35,6 +42,14 @@ export default function Hero() {
                 <div className='d-flex gap-4'>
                     <Button><Zap size={18} style={{color: 'black', marginRight: '1rem'}} /> RICHIEDI SOPRALLUOGO GRATUITO</Button>
                     <Button variant='dark'><Play size={18} style={{border: 'b-volt', marginRight: '1rem'}}/>ESPLORA SOLUZIONI</Button>
+                </div>
+
+                <div className='row mt-5'>
+                    {stats.map(stat => (
+                        <div className='col-4' key={stat.label}>
+                            <Stat {...stat} />
+                        </div>
+                    ))}
                 </div>
             </div>
 

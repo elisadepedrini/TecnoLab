@@ -45,6 +45,7 @@ colori: usa le variabili e le classi esistenti.
 - `Button`: varianti `circuit` (gradiente, CTA principale), `dark` (sfondo carbon, azione secondaria), `rose` (sfondo rosa, emergenza).
 - `Badge`: prop `bg`, `color`, `dot`.
 - `Tag`: etichetta tecnica, prop `color`.
+- `Stat`: valore + etichetta statici, prop `value`, `label`, `color` (default `var(--text)`).
 - Da fare quando servono: `CheckOption`, `InfoTile`, `MetricCounter`.
 
 ## Sezioni della pagina
