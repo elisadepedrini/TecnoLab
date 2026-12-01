@@ -44,6 +44,8 @@ colori: usa le variabili e le classi esistenti.
 
 ## Componenti (src/components/ui)
 - `Button`: varianti `circuit` (gradiente, CTA principale), `dark` (sfondo carbon, azione secondaria), `rose` (sfondo rosa, emergenza).
+  Prop `size` (`md` di default, `sm` per azioni secondarie compatte), `href` (diventa un link `<a>`),
+  `className`; le altre prop (`onClick`, `aria-label`…) passano all'elemento.
 - `Badge`: prop `bg`, `color`, `dot`.
 - `Tag`: etichetta tecnica, prop `color`.
 - `Stat`: valore + etichetta statici, prop `value`, `label`, `color` (default `var(--text)`).
@@ -54,6 +56,9 @@ colori: usa le variabili e le classi esistenti.
   `suffix`, `label`, `description`, `labelColor`, `suffixColor`. Numeri in formato italiano
   (3.450, 99,8). Il numero (`.metric-value`) scala con la larghezza della card
   (`min(5rem, 20cqi)`) e non esce mai dalla card.
+- `SolutionCard`: card `bg-carbon2` con foto in alto sfumata verso `--carbon-2`, `Badge` sopra la foto,
+  titolo, descrizione e uno slot `children` per il contenuto in fondo. Prop `image`, `imageAlt`,
+  `badge`, `title`, `titleSize` (`md`/`sm`), `description`.
 - Da fare quando serve: `CheckOption`.
 
 ## Sezioni della pagina

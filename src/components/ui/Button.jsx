@@ -1,16 +1,37 @@
-export default function Button({children, variant = 'circuit'}) {
+export default function Button({
+    children,
+    variant = 'circuit',
+    size = 'md',
+    href,
+    className = '',
+    ...rest
+}) {
 
     const variants = {
-        circuit: 'btn rounded-1 bg-circuit body-sm border-0 px-5 py-3',
-        dark: 'btn rounded-1 bg-badge2 c-text body-sm border-0 px-5 py-3',
-        rose: 'btn rounded-1 bg-rose body-sm border-0 px-5 py-3'
+        circuit: 'bg-circuit',
+        dark: 'bg-badge2 c-text',
+        rose: 'bg-rose'
     }
 
-    return(
-        <>
-        <button className= {variants[variant]} style={{fontWeight: '600'}}>
+    const sizes = {
+        md: 'body-sm px-5 py-3',
+        sm: 'label label-sm px-3 py-2'
+    }
+
+    const classes = `btn rounded-1 border-0 ${variants[variant]} ${sizes[size]} ${className}`;
+    const style = { fontWeight: '600' };
+
+    if (href) {
+        return (
+            <a href={href} className={classes} style={style} {...rest}>
+                {children}
+            </a>
+        )
+    }
+
+    return (
+        <button type="button" className={classes} style={style} {...rest}>
             {children}
         </button>
-        </>
     )
 }
