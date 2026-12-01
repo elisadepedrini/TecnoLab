@@ -1,5 +1,5 @@
-import lightsHome from '../../assets/lights-home.jpg'
 import Button from '../ui/Button';
+import HeroCard from './HeroCard';
 import Stat from '../ui/Stat';
 import { Zap, Play } from 'lucide-react'
 
@@ -55,10 +55,8 @@ export default function Hero() {
 
 
             {/* Immagine */}
-            <div className="col-5 mx-auto">
-                <div className='card border-0' style={{width: '460px', height: '530px', overflow: 'hidden'}}>
-                    <img className='rounded-4' src={lightsHome} alt="" />
-                </div>
+            <div className="col-5 pe-5 pb-4">
+                <HeroCard />
             </div>
 
         </div>

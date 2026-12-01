@@ -37,7 +37,8 @@ colori: usa le variabili e le classi esistenti.
 ## Effetti
 - Niente box-shadow classiche: glow giallo/arancio sugli hover
   (`0 0 24px rgba(255,229,0,0.4)`), bordi sottili `rgba(255,229,0,0.08)`.
-- Card "glass": sfondo `rgba(25,27,35,0.65)` + `backdrop-filter: blur(16px)`.
+- Card "glass": classe `.glass` (sfondo `rgba(25,27,35,0.65)` + `backdrop-filter: blur(16px)`,
+  bordo sottile volt, raggio `--radius-card`).
 - Animazioni: pallino pulsante, contatori che salgono, linee "circuito" con dash animati.
   Rispetta sempre `prefers-reduced-motion`.
 
@@ -46,7 +47,9 @@ colori: usa le variabili e le classi esistenti.
 - `Badge`: prop `bg`, `color`, `dot`.
 - `Tag`: etichetta tecnica, prop `color`.
 - `Stat`: valore + etichetta statici, prop `value`, `label`, `color` (default `var(--text)`).
-- Da fare quando servono: `CheckOption`, `InfoTile`, `MetricCounter`.
+- `InfoTile`: pannello `.glass` con icona, prop `icon`, `label`, `value`, `aside` (slot a destra, es. un `Badge`).
+- `ProgressBar`: barra con riempimento `bg-circuit`, prop `value` (0–100) e `label` (accessibilità).
+- Da fare quando servono: `CheckOption`, `MetricCounter`.
 
 ## Sezioni della pagina
 Navbar, Hero (`#home`), MetricsStrip, Solutions (`#servizi`), Simulator (`#simulatore`),
