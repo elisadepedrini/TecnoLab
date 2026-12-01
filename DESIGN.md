@@ -62,7 +62,13 @@ colori: usa le variabili e le classi esistenti.
 - `SolutionCard`: card `bg-carbon2` con foto in alto sfumata verso `--carbon-2`, `Badge` sopra la foto,
   titolo, descrizione e uno slot `children` per il contenuto in fondo. Prop `image`, `imageAlt`,
   `badge`, `title`, `titleSize` (`md`/`sm`), `description`.
-- Da fare quando serve: `CheckOption`.
+- `ChoiceTile`: riquadro selezionabile (radio nascosto), uno attivo per gruppo. Prop `name`,
+  `value`, `icon`, `iconColor`, `title`, `subtitle`, `selected`, `onSelect`.
+- `CheckOption`: checkbox con quadratino volt. Prop `label`, `checked`, `onChange(checked)`.
+- `RangeSlider`: slider a due tratti (min → mid nella prima metà, mid → max nella seconda),
+  parte percorsa a gradiente. Prop `id`, `value`, `onChange`, `min`, `mid`, `max`, `step`,
+  `marks`, `valueText`.
+- Importi grandi: `.metric-value` + `.price-value` (`min(5rem, 14cqi)`, dentro un `.metric-card`).
 
 ## Sezioni della pagina
 Navbar, Hero (`#home`), MetricsStrip, Solutions (`#servizi`), Simulator (`#simulatore`),
