@@ -17,7 +17,7 @@ export default function Hero() {
     };
 
     return (
-        <div className="hero row ps-5 pt-4">
+        <section id="home" className="hero row ps-5 pt-4">
             <div className="col-7">
                 <div className="d-inline-flex align-items-center flex-wrap gap-3 rounded-pill px-4 py-2 body-xs label bg-badge2">
                     <span className="d-inline-flex align-items-center gap-2" style={{ color: 'var(--volt)', letterSpacing: '1px' }}>
@@ -41,7 +41,7 @@ export default function Hero() {
 
                 <div className='d-flex gap-4'>
                     <Button href="#contatti"><Zap size={18} style={{color: 'black', marginRight: '1rem'}} /> RICHIEDI SOPRALLUOGO GRATUITO</Button>
-                    <Button variant='dark'><Play size={18} style={{border: 'b-volt', marginRight: '1rem'}}/>ESPLORA SOLUZIONI</Button>
+                    <Button variant='dark' href="#servizi"><Play size={18} style={{border: 'b-volt', marginRight: '1rem'}}/>ESPLORA SOLUZIONI</Button>
                 </div>
 
                 <div className='row mt-5'>
@@ -59,6 +59,6 @@ export default function Hero() {
                 <HeroCard />
             </div>
 
-        </div>
+        </section>
     )
 }

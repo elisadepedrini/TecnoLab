@@ -23,11 +23,11 @@ export default function Footer() {
                 <div className="container col-2 d-flex flex-column">
                     <h4 className="headline-xs c-text pb-2">NAVIGAZIONE</h4>
                     <ul className="list-unstyled c-text-p body-sm lh-lg">
-                        <li className="">Servizi industriali</li>
-                        <li className="">Smart Automation</li>
-                        <li className="">Fotovoltaico & BESS</li>
-                        <li className="">Profilo Aziendale</li>
-                        <li className="">Contatti & Sedi</li>
+                        <li><a className="footer-link" href="#industriale">Servizi industriali</a></li>
+                        <li><a className="footer-link" href="#smart">Smart Automation</a></li>
+                        <li><a className="footer-link" href="#fotovoltaico">Fotovoltaico & BESS</a></li>
+                        <li><a className="footer-link" href="#chi-siamo">Profilo Aziendale</a></li>
+                        <li><a className="footer-link" href="#contatti">Contatti & Sedi</a></li>
                     </ul>
                 </div>
 

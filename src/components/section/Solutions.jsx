@@ -50,6 +50,7 @@ export default function Solutions() {
             <div className="row g-4">
                 <div className="col-12 col-lg-7">
                     <SolutionCard
+                        id="smart"
                         image={smartAutomation}
                         imageAlt="Loft domotico con luci LED e pannello di controllo a parete"
                         badge={<Badge>Smart Automation 2026</Badge>}
@@ -71,6 +72,7 @@ export default function Solutions() {
 
                 <div className="col-12 col-lg-5">
                     <SolutionCard
+                        id="fotovoltaico"
                         image={zeroEmissioni}
                         imageAlt="Casa in pietra con pannelli fotovoltaici e sistema di accumulo al tramonto"
                         badge={<Badge color="var(--text-p)">Zero emissioni</Badge>}
@@ -90,6 +92,7 @@ export default function Solutions() {
 
                 <div className="col-12 col-lg-6">
                     <SolutionCard
+                        id="industriale"
                         image={impiantiIndustriali}
                         imageAlt="Quadro elettrico industriale aperto con bracci robotici sullo sfondo"
                         badge={<Badge color="var(--text)">Quadri BT / MT & PLC</Badge>}

@@ -26,6 +26,7 @@ export default function EmergencyCard() {
 
     return (
         <article
+            id="emergenze"
             className="h-100 d-flex flex-column p-4"
             style={{
                 borderRadius: 'var(--radius-card)',

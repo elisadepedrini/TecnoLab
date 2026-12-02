@@ -60,7 +60,7 @@ colori: usa le variabili e le classi esistenti.
   (3.450, 99,8). Il numero (`.metric-value`) scala con la larghezza della card
   (`min(5rem, 20cqi)`) e non esce mai dalla card.
 - `SolutionCard`: card `bg-carbon2` con foto in alto sfumata verso `--carbon-2`, `Badge` sopra la foto,
-  titolo, descrizione e uno slot `children` per il contenuto in fondo. Prop `image`, `imageAlt`,
+  titolo, descrizione e uno slot `children` per il contenuto in fondo. Prop `id` (ancora), `image`, `imageAlt`,
   `badge`, `title`, `titleSize` (`md`/`sm`), `description`.
 - `ChoiceTile`: riquadro selezionabile (radio nascosto), uno attivo per gruppo. Prop `name`,
   `value`, `icon`, `iconColor`, `title`, `subtitle`, `selected`, `onSelect`.
@@ -82,4 +82,6 @@ colori: usa le variabili e le classi esistenti.
 ## Sezioni della pagina
 Navbar, Hero (`#home`), MetricsStrip, Solutions (`#servizi`), Simulator (`#simulatore`),
 Pillars (`#chi-siamo`), Trust, ContactCta (`#contatti`), Footer.
+Dentro Solutions le card hanno ancore proprie: `#smart`, `#fotovoltaico`, `#industriale`, `#emergenze`.
+Lo scorrimento verso le ancore è morbido (disattivato con `prefers-reduced-motion`).
 Riferimenti visivi in `design/` (un'immagine per sezione).

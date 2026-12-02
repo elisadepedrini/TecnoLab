@@ -4,6 +4,7 @@ const titleSizes = {
 }
 
 export default function SolutionCard({
+    id,
     image,
     imageAlt = '',
     badge,
@@ -15,6 +16,7 @@ export default function SolutionCard({
 
     return (
         <article
+            id={id}
             className="bg-carbon2 h-100 d-flex flex-column overflow-hidden"
             style={{ borderRadius: 'var(--radius-card)' }}
         >
