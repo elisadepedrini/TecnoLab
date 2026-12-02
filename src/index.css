@@ -305,3 +305,27 @@ body {
   .nav-main-link { transition: none; }
   .led-pulse { animation: none; box-shadow: 0 0 6px currentColor; }
 }
+
+
+/* Footer: linea a gradiente in alto, sfondo bg-deep */
+.footer-main {
+  position: relative;
+  background-color: var(--bg-deep);
+}
+.footer-main::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--volt), var(--plasma) 50%, var(--rose));
+  box-shadow: 0 0 14px rgba(254, 107, 0, 0.45);
+}
+.footer-main .newsletter {
+  background-color: var(--carbon-1);
+  border-radius: var(--radius);
+}
+.footer-main .newsletter:focus-within { outline: 1px solid var(--volt); }
+.footer-main .newsletter input:focus { outline: none; }
+.footer-main .newsletter input::placeholder { color: var(--text-muted); }
