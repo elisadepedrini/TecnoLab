@@ -15,15 +15,78 @@ Anteprima visiva: [screenshot]
 
 ## Cos'è
 
-TecnoLab è un progetto personale di portfolio che simula il sito vetrina di un'azienda elettrica fittiza.
-L'obiettivo è sperimentare e migliorare le mie competenze in React e JS, dando particolare attenzione alle animazioni e alle micro-interazioni. Ho scelto di integrare effetti visivi ispirati all'elettricità, per rendere l'esperienza di navigazione più moderna, originale e memorabile.
+TecnoLab è un progetto personale di portfolio che simula il sito vetrina di un'azienda elettrica fittizia.
+L'obiettivo è sperimentare e migliorare le mie competenze in React e JS e l'aiuto dell'IA.
+
+Lo stile è "Cyber-Industrial": sfondi quasi neri, accenti elettrici giallo, arancio e pesca, bagliori (glow) al posto delle ombre classiche.
 
 ## Stack Tecnologico
- - **React** per l'interfaccia a componenti
- - **Bootstrap 5** per griglia e utility di layout, affiancato da CSS personalizzato
+ - **React 19** per l'interfaccia a componenti
+ - **Vite** per lo sviluppo e la build
+ - **Bootstrap 5** per griglia e utility di layout, affiancato da CSS personalizzato con un design system a variabili
  - **Lucide React** per le icone
+ - **Oxlint** per il controllo del codice
+ - Font **Syne** (titoli) e **Space Grotesk** (testi) da Google Fonts
 
-** Ancora da completare **
+## Sezioni della pagina
+
+Il sito è una one-page: i link della navbar e del footer portano alle sezioni con uno scorrimento morbido.
+
+| Sezione | Contenuto |
+|---|---|
+| **Navbar** | Marchio, link alle sezioni, badge "Pronto intervento" con LED pulsante, menu hamburger su mobile |
+| **Hero** | Titolo con parola a gradiente, statistiche e card con pannello "glass" e barra di carica dello storage |
+| **MetricsStrip** | Quattro numeri chiave che salgono da 0 quando entrano nello schermo |
+| **Solutions** | Griglia a blocchi con tre servizi e una card per le emergenze con chiamata diretta e "copia numero" |
+| **Simulator** | Preventivo interattivo: tipologia, metratura con slider e dotazioni, con stima ricalcolata in tempo reale |
+| **Pillars** | I tre punti di forza dell'azienda |
+| **Trust** | Partner certificati e recensioni dei clienti |
+| **ContactCta** | Modulo di richiesta sopralluogo con validazione dei campi |
+| **Footer** | Navigazione, numero di emergenza, iscrizione al bollettino tecnico e barra legale |
+
+## Interazioni e dettagli
+
+- **Contatori animati**: i numeri della MetricsStrip partono da 0 quando la sezione diventa visibile (`IntersectionObserver` + `requestAnimationFrame`).
+- **Simulatore**: la stima (importo, potenza, risparmio annuo e anni di ammortamento) si aggiorna a ogni scelta. Lo slider della metratura è a due tratti, così il valore di riferimento di 500 m² sta sempre al centro.
+- **Moduli**: il modulo contatti e l'iscrizione al bollettino controllano i campi e aprono il programma di posta con la richiesta già compilata (il sito non ha un backend).
+- **Numeri sempre dentro le card**: le cifre grandi usano le container query (`cqi`), così si adattano alla larghezza della card senza mai uscirne.
+- **Hover elettrici**: i bottoni si illuminano con un glow giallo, rosa o con un bordo volt, secondo la variante.
+
+## Accessibilità e responsive
+
+- Tutte le animazioni rispettano `prefers-reduced-motion`: con il movimento ridotto i contatori mostrano subito il valore finale e il LED resta fermo.
+- I controlli del simulatore sono veri radio button, checkbox e slider, utilizzabili anche da tastiera, con un contorno volt visibile al focus.
+- I campi dei moduli hanno etichette collegate e messaggi di errore letti dai lettori di schermo.
+- Il layout si adatta da 360px a 1920px senza scorrimento orizzontale; i titoli grandi hanno una dimensione fluida.
+
+## Struttura del progetto
+
+```
+src/
+├── components/
+│   ├── layout/    Navbar, Footer
+│   ├── section/   una sezione della pagina per file (Hero, Solutions, Simulator, ...)
+│   └── ui/        componenti riutilizzabili (Button, Badge, MetricCounter, RangeSlider, ...)
+├── assets/        immagini
+└── index.css      design system: variabili colore, tipografia, classi utility
+design/            riferimenti visivi, un'immagine per sezione
+DESIGN.md          documentazione del design system e dei componenti
+```
+
+## Come avviarlo in locale
+
+Serve Node.js.
+
+```bash
+npm install      # installa le dipendenze
+npm run dev      # avvia il server di sviluppo
+npm run build    # crea la versione di produzione in dist/
+npm run lint     # controlla il codice
+```
+
+## Nota sui contenuti
+
+Azienda, recensioni, partner, numeri di telefono e indirizzi email sono inventati. Gli indirizzi usano il dominio riservato `.example`, quindi nessun messaggio arriva a destinatari reali. I prezzi del simulatore sono indicativi e servono solo a dimostrare il calcolo.
 
 ## Contatti
 
