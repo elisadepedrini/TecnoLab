@@ -5,6 +5,7 @@ import MetricsStrip from "./components/section/MetricsStrip"
 import Solutions from "./components/section/Solutions"
 import Simulator from "./components/section/Simulator"
 import Pillars from "./components/section/Pillars"
+import Trust from "./components/section/Trust"
 
 
 function App() {
@@ -18,6 +19,7 @@ function App() {
      <Solutions />
      <Simulator />
      <Pillars />
+     <Trust />
      <Footer />
     </>
   )

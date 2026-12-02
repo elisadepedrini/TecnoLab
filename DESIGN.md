@@ -70,6 +70,8 @@ colori: usa le variabili e le classi esistenti.
   `marks`, `valueText`.
 - `FeatureCard`: card `bg-carbon2` con icona in un quadratino `bg-badge2`, titolo e descrizione.
   Prop `icon`, `iconColor`, `title`, `description`.
+- `TestimonialCard`: recensione con stelle volt, citazione e firma (iniziale in un quadratino
+  `bg-badge2`, nome e ruolo). Prop `quote`, `name`, `role`, `initialColor`, `rating`.
 - Importi grandi: `.metric-value` + `.price-value` (`min(5rem, 14cqi)`, dentro un `.metric-card`).
 
 ## Sezioni della pagina
