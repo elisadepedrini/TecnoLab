@@ -72,6 +72,11 @@ colori: usa le variabili e le classi esistenti.
   Prop `icon`, `iconColor`, `title`, `description`.
 - `TestimonialCard`: recensione con stelle volt, citazione e firma (iniziale in un quadratino
   `bg-badge2`, nome e ruolo). Prop `quote`, `name`, `role`, `initialColor`, `rating`.
+- `IconBox`: quadratino `bg-badge2` con icona (o iniziale) colorata. Prop `color`, `size`
+  (40 di default), `className`. Usato da `FeatureCard`, `TestimonialCard`, `InfoTile`, `ContactCta`.
+- `FormField`: etichetta + campo (`as` `input`/`textarea`) + messaggio di errore collegato con
+  `aria-describedby`. Prop `id`, `label`, `type`, `required`, `error`, `className`; le altre
+  passano al campo. Stile in `.form-field` (fondo `--carbon-1`, bordo volt al focus, rose in errore).
 - Importi grandi: `.metric-value` + `.price-value` (`min(5rem, 14cqi)`, dentro un `.metric-card`).
 
 ## Sezioni della pagina

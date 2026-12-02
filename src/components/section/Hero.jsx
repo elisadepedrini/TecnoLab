@@ -40,7 +40,7 @@ export default function Hero() {
 
 
                 <div className='d-flex gap-4'>
-                    <Button><Zap size={18} style={{color: 'black', marginRight: '1rem'}} /> RICHIEDI SOPRALLUOGO GRATUITO</Button>
+                    <Button href="#contatti"><Zap size={18} style={{color: 'black', marginRight: '1rem'}} /> RICHIEDI SOPRALLUOGO GRATUITO</Button>
                     <Button variant='dark'><Play size={18} style={{border: 'b-volt', marginRight: '1rem'}}/>ESPLORA SOLUZIONI</Button>
                 </div>
 

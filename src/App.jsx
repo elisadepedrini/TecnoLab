@@ -6,6 +6,7 @@ import Solutions from "./components/section/Solutions"
 import Simulator from "./components/section/Simulator"
 import Pillars from "./components/section/Pillars"
 import Trust from "./components/section/Trust"
+import ContactCta from "./components/section/ContactCta"
 
 
 function App() {
@@ -20,6 +21,7 @@ function App() {
      <Simulator />
      <Pillars />
      <Trust />
+     <ContactCta />
      <Footer />
     </>
   )

@@ -1,4 +1,5 @@
 import { Star } from 'lucide-react'
+import IconBox from './IconBox'
 
 export default function TestimonialCard({ quote, name, role, initialColor = 'var(--volt)', rating = 5 }) {
 
@@ -15,13 +16,9 @@ export default function TestimonialCard({ quote, name, role, initialColor = 'var
             </blockquote>
 
             <figcaption className="d-flex align-items-center gap-3 mt-auto">
-                <span
-                    className="d-inline-flex align-items-center justify-content-center bg-badge2 flex-shrink-0 headline-sm"
-                    style={{ width: 36, height: 36, borderRadius: 'var(--radius)', color: initialColor, fontSize: '1rem' }}
-                    aria-hidden="true"
-                >
-                    {name.replace(/^(Arch\.|Ing\.|Dott\.)\s*/, '').charAt(0)}
-                </span>
+                <IconBox color={initialColor} size={36} className="headline-sm">
+                    <span style={{ fontSize: '1rem' }}>{name.replace(/^(Arch\.|Ing\.|Dott\.)\s*/, '').charAt(0)}</span>
+                </IconBox>
                 <span className="d-flex flex-column">
                     <span className="body-xs c-text" style={{ fontWeight: 700 }}>{name}</span>
                     <span className="body-xs c-volt mt-1">{role}</span>

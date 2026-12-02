@@ -42,7 +42,7 @@ export default function Navbar() {
                             dot
                             />
 
-                            <Button children= 'RICHIEDI PREVENTIVO'/>
+                            <Button href="#contatti">RICHIEDI PREVENTIVO</Button>
                         </div>
                     </div>
                 </div>
