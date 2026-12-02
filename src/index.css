@@ -275,3 +275,33 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .footer-link { transition: none; }
 }
+
+
+/* Navbar */
+.nav-main {
+  background-color: var(--bg-deep);
+  border-bottom: 1px solid rgba(255, 229, 0, 0.08);
+}
+.nav-main .navbar-brand { line-height: 1.1; }
+.nav-main-link {
+  color: var(--text-p);
+  transition: color 0.2s ease;
+}
+.nav-main-link:hover,
+.nav-main-link:focus-visible { color: var(--volt); }
+.nav-main .navbar-toggler:focus { box-shadow: 0 0 0 2px var(--volt); }
+
+/* LED pulsante (es. pallino del badge "Pronto intervento") */
+.led-pulse {
+  box-shadow: 0 0 0 0 currentColor;
+  animation: led-pulse 1.8s ease-out infinite;
+}
+@keyframes led-pulse {
+  0%   { box-shadow: 0 0 0 0 color-mix(in srgb, currentColor 60%, transparent); }
+  100% { box-shadow: 0 0 0 6px color-mix(in srgb, currentColor 0%, transparent); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-main-link { transition: none; }
+  .led-pulse { animation: none; box-shadow: 0 0 6px currentColor; }
+}

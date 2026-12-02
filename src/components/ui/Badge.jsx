@@ -2,7 +2,8 @@ export default function Badge({
     children,
     bg = 'dark',
     color = 'var(--volt)',
-    dot = false
+    dot = false,
+    pulse = false
 }) {
 
 const bgVariants = {
@@ -18,6 +19,8 @@ const bgVariants = {
         >
             {dot && (
                 <span
+                    className={pulse ? 'led-pulse' : undefined}
+                    aria-hidden="true"
                     style={{
                         width: 6,
                         height: 6,

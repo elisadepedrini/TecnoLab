@@ -49,7 +49,7 @@ colori: usa le variabili e le classi esistenti.
 - `Button`: varianti `circuit` (gradiente, CTA principale), `dark` (sfondo carbon, azione secondaria), `rose` (sfondo rosa, emergenza).
   Prop `size` (`md` di default, `sm` per azioni secondarie compatte), `href` (diventa un link `<a>`),
   `className`; le altre prop (`onClick`, `aria-label`…) passano all'elemento.
-- `Badge`: prop `bg`, `color`, `dot`.
+- `Badge`: prop `bg`, `color`, `dot`, `pulse` (pallino pulsante `.led-pulse`, fermo con `prefers-reduced-motion`).
 - `Tag`: etichetta tecnica, prop `color`.
 - `Stat`: valore + etichetta statici, prop `value`, `label`, `color` (default `var(--text)`).
 - `InfoTile`: pannello `.glass` con icona, prop `icon`, `label`, `value`, `aside` (slot a destra, es. un `Badge`).

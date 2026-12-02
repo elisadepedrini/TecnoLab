@@ -1,52 +1,55 @@
+import { Menu } from 'lucide-react'
 import Badge from "../ui/Badge";
 import Button from "../ui/Button";
+
+const links = [
+    { label: 'Servizi', href: '#servizi' },
+    { label: 'Impianti smart', href: '#smart' },
+    { label: 'Fotovoltaico', href: '#fotovoltaico' },
+    { label: 'Emergenze H24', href: '#emergenze' },
+    { label: 'Chi siamo', href: '#chi-siamo' },
+    { label: 'Contatti', href: '#contatti' },
+];
 
 export default function Navbar() {
 
     return (
-        <>
-            <nav className="navbar navbar-expand-lg">
-                <div className="container-fluid">
-                    <div className="d-flex flex-column text-center ps-4">
-                        <a className="navbar-brand headline-sm c-text" href="#home">TECNOLAB</a>
-                        <a className="navbar-brand body-sm c-volt" href="#home">ELETTROTECNICA DINAMICA</a>
-                    </div>
-                    
-                    <div className="collapse navbar-collapse align-items-center">
-                        <ul className="navbar-nav mx-auto mb-2 mb-lg-0">
-                            <li className="nav-item">
-                                <a className="nav-link c-text-p" href="#servizi">SERVIZI</a>
-                            </li>
-                            <li className="nav-item">
-                                <a className="nav-link c-text-p" href="#smart">IMPIANTI SMART</a>
-                            </li>
-                            <li className="nav-item">
-                                <a className="nav-link c-text-p" href="#fotovoltaico">FOTOVOLTAICO</a>
-                            </li>
-                            <li className="nav-item">
-                                <a className="nav-link c-text-p" href="#emergenze">EMERGENZE H24</a>
-                            </li>
-                            <li className="nav-item">
-                                <a className="nav-link c-text-p" href="#chi-siamo">CHI SIAMO</a>
-                            </li>
-                            <li className="nav-item">
-                                <a className="nav-link c-text-p" href="#contatti">CONTATTI</a>
-                            </li>
-                        </ul>
+        <nav className="navbar navbar-expand-xl nav-main px-4 py-3" aria-label="Navigazione principale">
+            <div className="container-fluid px-0">
 
-                        <div className="d-flex align-items-center gap-3 pe-4">
-                            <Badge 
-                            children = '24/7 PRONTO INTERVENTO'
-                            bg = 'violet'
-                            color = 'var(--rose)'
-                            dot
-                            />
+                {/* Marchio */}
+                <a className="navbar-brand d-flex flex-column me-4" href="#home">
+                    <span className="headline-sm c-text" style={{ fontWeight: 800 }}>TECNOLAB</span>
+                    <span className="label label-sm c-volt">Elettrotecnica dinamica</span>
+                </a>
 
-                            <Button href="#contatti">RICHIEDI PREVENTIVO</Button>
-                        </div>
+                <button
+                    className="navbar-toggler border-0 c-text"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menu-principale"
+                    aria-controls="menu-principale"
+                    aria-expanded="false"
+                    aria-label="Apri il menu"
+                >
+                    <Menu size={24} />
+                </button>
+
+                <div className="collapse navbar-collapse" id="menu-principale">
+                    <ul className="navbar-nav mx-auto gap-xl-2 my-3 my-xl-0">
+                        {links.map(link => (
+                            <li className="nav-item" key={link.href}>
+                                <a className="nav-link nav-main-link label label-lg" href={link.href}>{link.label}</a>
+                            </li>
+                        ))}
+                    </ul>
+
+                    <div className="d-flex flex-column flex-sm-row align-items-sm-center gap-3">
+                        <Badge bg="violet" color="var(--rose)" dot pulse>24/7 PRONTO INTERVENTO</Badge>
+                        <Button href="#contatti">RICHIEDI PREVENTIVO</Button>
                     </div>
                 </div>
-            </nav>
-        </>
+            </div>
+        </nav>
     )
 }
