@@ -2,6 +2,10 @@ import { useEffect, useRef, useState } from 'react'
 
 const DURATION = 1600;
 
+// Senza animazione (movimento ridotto o browser senza IntersectionObserver) il numero è subito quello finale
+const skipAnimation = () =>
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window);
+
 function format(value, decimals) {
     return new Intl.NumberFormat('it-IT', {
         minimumFractionDigits: decimals,
@@ -20,16 +24,11 @@ export default function MetricCounter({
     suffixColor = 'var(--volt)',
 }) {
     const ref = useRef(null);
-    const [current, setCurrent] = useState(0);
+    const [current, setCurrent] = useState(() => (skipAnimation() ? value : 0));
 
     useEffect(() => {
         const node = ref.current;
-        const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-        if (reduceMotion || !('IntersectionObserver' in window)) {
-            setCurrent(value);
-            return;
-        }
+        if (skipAnimation()) return;
 
         let frame;
         const observer = new IntersectionObserver(([entry]) => {
