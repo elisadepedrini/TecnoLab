@@ -6,24 +6,7 @@ import Badge from '../ui/Badge'
 import Tag from '../ui/Tag'
 import SolutionCard from '../ui/SolutionCard'
 import EmergencyCard from './EmergencyCard'
-
-const smartFeatures = [
-    { label: 'Luce Dinamica', value: 'CCT Tunable White', color: 'var(--volt)' },
-    { label: 'Gestione Carichi', value: 'Anti-sgancio intelligente', color: 'var(--peach)' },
-    { label: 'Biometria & AI', value: 'Scenari predittivi', color: 'var(--text)' },
-];
-
-const solarChecks = [
-    'Rendimento garantito 30 anni (>87.4%)',
-    'Ricarica veicoli elettrici bidirezionale V2H',
-    'Gestione GSE e pratiche Enel a carico nostro',
-];
-
-const industrialTags = [
-    'Cabine trasformazione 15-20 kV',
-    'Termografia all\'infrarosso',
-    'Manutenzione predittiva',
-];
+import { smartFeatures, solarChecks, industrialTags } from '../../data/solutions'
 
 export default function Solutions() {
 

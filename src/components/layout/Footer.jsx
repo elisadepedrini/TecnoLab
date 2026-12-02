@@ -1,24 +1,9 @@
 import { useState } from 'react'
 import { Zap } from 'lucide-react'
 import Tag from '../ui/Tag'
-
-const NEWSLETTER_EMAIL = 'bollettino@tecnolab.example';
-
-const certifications = [
-    { label: 'DM 37/08 Lett. A, B, C' },
-    { label: 'ISO 9001:2015' },
-    { label: 'Alta tensione CEI 11-27', color: 'var(--volt)' },
-];
-
-const navigation = [
-    { label: 'Servizi Industriali', href: '#industriale' },
-    { label: 'Smart Automation', href: '#smart' },
-    { label: 'Fotovoltaico & BESS', href: '#fotovoltaico' },
-    { label: 'Profilo Aziendale', href: '#chi-siamo' },
-    { label: 'Contatti & Sedi', href: '#contatti' },
-];
-
-const legal = ['Privacy Policy', 'Condizioni Generali', 'Certificati di Conformità'];
+import { certifications } from '../../data/footer'
+import { footerLinks as navigation, legalLinks as legal } from '../../data/navigation'
+import { emails, phone } from '../../data/contacts'
 
 export default function Footer() {
     const [email, setEmail] = useState('');
@@ -30,7 +15,7 @@ export default function Footer() {
             setMessage('Inserisci un indirizzo email valido.');
             return;
         }
-        window.location.href = `mailto:${NEWSLETTER_EMAIL}`
+        window.location.href = `mailto:${emails.newsletter}`
             + `?subject=${encodeURIComponent('Iscrizione al Bollettino Tecnico')}`
             + `&body=${encodeURIComponent(`Vorrei iscrivermi al Bollettino Tecnico con l'indirizzo: ${email.trim()}`)}`;
         setMessage('Si è aperto il tuo programma di posta: premi Invia per completare l\'iscrizione.');
@@ -71,7 +56,7 @@ export default function Footer() {
                     <h2 className="label label-md c-text mb-3">Emergenze & Hub</h2>
                     <div className="bg-carbon1 p-3" style={{ borderRadius: 'var(--radius-card)' }}>
                         <p className="label label-sm c-peach mb-1">Centrale operativa H24</p>
-                        <a href="tel:800920400" className="headline-sm c-text text-decoration-none d-block mb-1">800 920 400</a>
+                        <a href={`tel:${phone.tel}`} className="headline-sm c-text text-decoration-none d-block mb-1">{phone.display}</a>
                         <p className="body-sm c-text-p mb-0">Intervento prioritario entro 45 min su tutta la rete industriale.</p>
                     </div>
                 </div>

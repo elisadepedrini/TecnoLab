@@ -1,15 +1,9 @@
 import { useState } from 'react'
-import { Lightbulb, MapPin, Mail } from 'lucide-react'
+import { Lightbulb } from 'lucide-react'
 import FormField from '../ui/FormField'
 import IconBox from '../ui/IconBox'
 import Button from '../ui/Button'
-
-const CONTACT_EMAIL = 'ingegneria@tecnolab.example';
-
-const contacts = [
-    { icon: MapPin, label: 'Sede centrale operativa', value: 'Via dell\'Elettrotecnica 42, 20138 Milano' },
-    { icon: Mail, label: 'Ufficio tecnico & gare', value: CONTACT_EMAIL, href: `mailto:${CONTACT_EMAIL}` },
-];
+import { emails, contactChannels as contacts } from '../../data/contacts'
 
 const emptyForm = { nome: '', telefono: '', email: '', data: '', descrizione: '' };
 
@@ -37,7 +31,7 @@ function buildMailto(form) {
         form.descrizione || '-',
     ].join('\n');
 
-    return `mailto:${CONTACT_EMAIL}`
+    return `mailto:${emails.engineering}`
         + `?subject=${encodeURIComponent(`Richiesta sopralluogo elettrico - ${form.nome}`)}`
         + `&body=${encodeURIComponent(body)}`;
 }

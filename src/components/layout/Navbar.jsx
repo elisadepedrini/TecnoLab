@@ -1,15 +1,7 @@
 import { Menu } from 'lucide-react'
 import Badge from "../ui/Badge";
 import Button from "../ui/Button";
-
-const links = [
-    { label: 'Servizi', href: '#servizi' },
-    { label: 'Impianti smart', href: '#smart' },
-    { label: 'Fotovoltaico', href: '#fotovoltaico' },
-    { label: 'Emergenze H24', href: '#emergenze' },
-    { label: 'Chi siamo', href: '#chi-siamo' },
-    { label: 'Contatti', href: '#contatti' },
-];
+import { mainLinks as links } from "../../data/navigation";
 
 export default function Navbar() {
 

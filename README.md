@@ -67,6 +67,7 @@ src/
 │   ├── layout/    Navbar, Footer
 │   ├── section/   una sezione della pagina per file (Hero, Solutions, Simulator, ...)
 │   └── ui/        componenti riutilizzabili (Button, Badge, MetricCounter, RangeSlider, ...)
+├── data/          testi, liste e contatti separati dai componenti
 ├── assets/        immagini
 └── index.css      design system: variabili colore, tipografia, classi utility
 design/            riferimenti visivi, un'immagine per sezione

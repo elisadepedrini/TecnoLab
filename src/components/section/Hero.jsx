@@ -2,12 +2,7 @@ import Button from '../ui/Button';
 import HeroCard from './HeroCard';
 import Stat from '../ui/Stat';
 import { Zap, Play } from 'lucide-react'
-
-const stats = [
-    { value: '0.08 s', label: 'Switch UPS ibrido', color: 'var(--volt)' },
-    { value: '100%', label: 'DM 37/08 Lett. A-G' },
-    { value: '30 Anni', label: 'Garanzia impianti FV', color: 'var(--peach)' },
-];
+import { stats } from '../../data/hero'
 
 export default function Hero() {
 
@@ -38,7 +33,6 @@ export default function Hero() {
 
                 <p className="c-text-p body-md">Progettazione elettrotecnica avanzata, domotica neurale KNX, fotovoltaico con accumulo a stato solido e quadri MT/BT industriali certificati. Sicurezza assoluta, zero cadute di tensione e controllo biometrico in un solo tocco.</p>
 
-
                 <div className='d-flex flex-column flex-sm-row gap-3 gap-sm-4'>
                     <Button href="#contatti"><Zap size={18} style={{color: 'black', marginRight: '1rem'}} /> RICHIEDI SOPRALLUOGO GRATUITO</Button>
                     <Button variant='dark' href="#servizi"><Play size={18} style={{border: 'b-volt', marginRight: '1rem'}}/>ESPLORA SOLUZIONI</Button>
@@ -52,7 +46,6 @@ export default function Hero() {
                     ))}
                 </div>
             </div>
-
 
             {/* Immagine */}
             <div className="col-12 col-lg-5 pe-lg-5 pt-5 pt-lg-0 pb-4">

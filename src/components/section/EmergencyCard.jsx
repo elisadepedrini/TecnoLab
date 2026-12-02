@@ -2,9 +2,7 @@ import { useEffect, useState } from 'react'
 import { Phone } from 'lucide-react'
 import Badge from '../ui/Badge'
 import Button from '../ui/Button'
-
-const PHONE_DISPLAY = '800 920 400';
-const PHONE_TEL = '800920400';
+import { phone } from '../../data/contacts'
 
 export default function EmergencyCard() {
     const [copied, setCopied] = useState(false);
@@ -17,7 +15,7 @@ export default function EmergencyCard() {
 
     const copyNumber = async () => {
         try {
-            await navigator.clipboard.writeText(PHONE_DISPLAY);
+            await navigator.clipboard.writeText(phone.display);
             setCopied(true);
         } catch {
             setCopied(false);
@@ -45,9 +43,9 @@ export default function EmergencyCard() {
             </p>
 
             <div className="d-flex align-items-center gap-2 mt-auto pt-4">
-                <Button variant="rose" href={`tel:${PHONE_TEL}`} className="flex-grow-1">
+                <Button variant="rose" href={`tel:${phone.tel}`} className="flex-grow-1">
                     <Phone size={16} style={{ marginRight: '0.75rem' }} />
-                    CHIAMA ORA: {PHONE_DISPLAY}
+                    CHIAMA ORA: {phone.display}
                 </Button>
                 <Button variant="dark" size="sm" onClick={copyNumber}>
                     <span aria-live="polite">{copied ? 'Copiato' : 'Copia numero'}</span>
