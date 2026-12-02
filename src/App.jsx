@@ -4,6 +4,7 @@ import Hero from "./components/section/Hero"
 import MetricsStrip from "./components/section/MetricsStrip"
 import Solutions from "./components/section/Solutions"
 import Simulator from "./components/section/Simulator"
+import Pillars from "./components/section/Pillars"
 
 
 function App() {
@@ -16,6 +17,7 @@ function App() {
      <MetricsStrip />
      <Solutions />
      <Simulator />
+     <Pillars />
      <Footer />
     </>
   )

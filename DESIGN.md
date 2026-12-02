@@ -68,6 +68,8 @@ colori: usa le variabili e le classi esistenti.
 - `RangeSlider`: slider a due tratti (min → mid nella prima metà, mid → max nella seconda),
   parte percorsa a gradiente. Prop `id`, `value`, `onChange`, `min`, `mid`, `max`, `step`,
   `marks`, `valueText`.
+- `FeatureCard`: card `bg-carbon2` con icona in un quadratino `bg-badge2`, titolo e descrizione.
+  Prop `icon`, `iconColor`, `title`, `description`.
 - Importi grandi: `.metric-value` + `.price-value` (`min(5rem, 14cqi)`, dentro un `.metric-card`).
 
 ## Sezioni della pagina
