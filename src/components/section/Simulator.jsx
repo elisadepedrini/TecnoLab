@@ -51,7 +51,7 @@ export default function Simulator() {
     };
 
     return (
-        <section id="simulatore" className="bg-base px-5 py-5">
+        <section id="simulatore" className="bg-base px-3 px-lg-5 py-5">
 
             {/* Intestazione */}
             <div className="text-center mx-auto mb-5" style={{ maxWidth: '44rem' }}>

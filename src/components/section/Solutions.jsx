@@ -28,7 +28,7 @@ const industrialTags = [
 export default function Solutions() {
 
     return (
-        <section id="servizi" className="bg-base px-5 py-5">
+        <section id="servizi" className="bg-base px-3 px-lg-5 py-5">
 
             {/* Intestazione */}
             <div className="row align-items-end mb-5">
@@ -53,7 +53,7 @@ export default function Solutions() {
                         id="smart"
                         image={smartAutomation}
                         imageAlt="Loft domotico con luci LED e pannello di controllo a parete"
-                        badge={<Badge>Smart Automation 2026</Badge>}
+                        badge={<Badge>SMART AUTOMATION 2026</Badge>}
                         title="Impianti Smart & Domotica AI"
                         description="Standard KNX e protocolli DALI-2 sincronizzati da machine-learning locale per auto-ottimizzare comfort climatico, illuminotecnica circadiana e bilanciamento dei carichi senza dispersioni."
                     >
@@ -75,7 +75,7 @@ export default function Solutions() {
                         id="fotovoltaico"
                         image={zeroEmissioni}
                         imageAlt="Casa in pietra con pannelli fotovoltaici e sistema di accumulo al tramonto"
-                        badge={<Badge color="var(--text-p)">Zero emissioni</Badge>}
+                        badge={<Badge color="var(--text-p)">ZERO EMISSIONI</Badge>}
                         title="Fotovoltaico & BESS Dinamico"
                         description="Moduli bifacciali TOPCon al silicio cristallino con microinverter dedicati e sistemi d'accumulo con celle a stato solido non infiammabili."
                     >
@@ -95,7 +95,7 @@ export default function Solutions() {
                         id="industriale"
                         image={impiantiIndustriali}
                         imageAlt="Quadro elettrico industriale aperto con bracci robotici sullo sfondo"
-                        badge={<Badge color="var(--text)">Quadri BT / MT & PLC</Badge>}
+                        badge={<Badge color="var(--text)">QUADRI BT / MT & PLC</Badge>}
                         title="Impianti Industriali e Cabine MT"
                         titleSize="sm"
                         description="Realizzazione quadri Form 4b conformi CEI EN 61439-1/2, rifasamento automatico, canalizzazioni blindosbarra e telecontrollo SCADA per poli produttivi ad alta intensità."

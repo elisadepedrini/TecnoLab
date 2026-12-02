@@ -68,9 +68,9 @@ export default function ContactCta() {
     };
 
     return (
-        <section id="contatti" className="bg-base px-5 py-5">
+        <section id="contatti" className="bg-base px-3 px-lg-5 py-5">
             <div
-                className="row g-5 mx-0 p-4 p-lg-5"
+                className="row g-4 g-lg-5 mx-0 p-2 p-sm-3 p-lg-5"
                 style={{
                     borderRadius: 'var(--radius-card)',
                     background: `
@@ -98,7 +98,7 @@ export default function ContactCta() {
                                 <span className="d-flex flex-column">
                                     <span className="label label-sm c-volt">{label}</span>
                                     {href
-                                        ? <a href={href} className="body-sm c-text text-decoration-none">{value}</a>
+                                        ? <a href={href} className="body-sm c-text text-decoration-none text-break">{value}</a>
                                         : <span className="body-sm c-text">{value}</span>}
                                 </span>
                             </li>

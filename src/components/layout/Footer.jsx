@@ -37,8 +37,8 @@ export default function Footer() {
     };
 
     return (
-        <footer className="footer-main px-5 pt-5">
-            <div className="row g-5 pb-5">
+        <footer className="footer-main px-3 px-lg-5 pt-5">
+            <div className="row g-4 g-lg-5 pb-5">
 
                 {/* Marchio */}
                 <div className="col-12 col-md-6 col-lg-4">
@@ -90,6 +90,7 @@ export default function Footer() {
                             type="email"
                             autoComplete="email"
                             className="flex-grow-1 bg-transparent body-sm border-0 c-text px-3 py-2"
+                            style={{ minWidth: 0 }}
                             placeholder="Indirizzo email aziendale"
                             value={email}
                             onChange={(e) => { setEmail(e.target.value); setMessage(''); }}

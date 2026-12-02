@@ -33,6 +33,11 @@ colori: usa le variabili e le classi esistenti.
   Pillole e LED: completamente rotondi.
 - Layout: griglia Bootstrap 5 (12 colonne). Bootstrap solo per layout e utility,
   il design è in `index.css`.
+- Margini laterali delle sezioni: `px-3 px-lg-5` (16px su mobile, 48px da 992px). Le griglie con
+  gutter grandi (`g-5`) vanno ridotte su mobile (`g-4 g-lg-5`), altrimenti sforano.
+- Titoli grandi fluidi: `headline-display` `clamp(2.5rem, 8vw, 4.5rem)`, `headline-lg`
+  `clamp(1.75rem, 7vw, 3rem)`. Sul desktop restano alla dimensione piena.
+- La pagina non deve mai scorrere in orizzontale, da 360px a 1920px.
 
 ## Effetti
 - Niente box-shadow classiche: glow giallo/arancio sugli hover

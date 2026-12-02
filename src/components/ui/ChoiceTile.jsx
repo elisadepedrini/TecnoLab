@@ -11,7 +11,7 @@ export default function ChoiceTile({ name, value, icon, iconColor = 'var(--volt)
                 onChange={() => onSelect(value)}
             />
             <span style={{ color: iconColor }}>{icon}</span>
-            <span className="label label-sm c-text mt-1">{title}</span>
+            <span className="label label-sm c-text mt-1 text-break">{title}</span>
             <span className="body-xs c-text-p">{subtitle}</span>
         </label>
     )

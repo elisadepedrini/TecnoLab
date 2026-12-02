@@ -25,7 +25,7 @@ const pillars = [
 export default function Pillars() {
 
     return (
-        <section id="chi-siamo" className="bg-base px-5 py-5">
+        <section id="chi-siamo" className="bg-base px-3 px-lg-5 py-5">
             <div className="mb-5" style={{ maxWidth: '40rem' }}>
                 <p className="label label-sm c-peach mb-2">Standard esecutivo superiore</p>
                 <h2 className="headline-lg c-text mb-0">I Tre Pilastri dell'Ingegneria Elettrica TecnoLab</h2>

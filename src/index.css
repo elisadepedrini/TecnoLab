@@ -55,8 +55,8 @@ body {
 }
 
 
-.headline-display { font: 800 4.5rem/4.75rem var(--font-display); letter-spacing: -0.04em; }
-.headline-lg      { font: 700 3rem/3.5rem var(--font-display);   letter-spacing: -0.03em; }
+.headline-display { font: 800 clamp(2.5rem, 8vw, 4.5rem)/1.055 var(--font-display); letter-spacing: -0.04em; }
+.headline-lg      { font: 700 clamp(1.75rem, 7vw, 3rem)/1.167 var(--font-display);   letter-spacing: -0.03em; }
 .headline-md      { font: 700 2rem/2.5rem var(--font-display);   letter-spacing: -0.02em; }
 .headline-sm      { font: 600 1.375rem/1.75rem var(--font-display); letter-spacing: -0.01em; }
 .headline-xs      { font: 500 0.95rem/0.105rem var(--font-display); letter-spacing: -0.005em;}
@@ -329,3 +329,10 @@ body {
 .footer-main .newsletter:focus-within { outline: 1px solid var(--volt); }
 .footer-main .newsletter input:focus { outline: none; }
 .footer-main .newsletter input::placeholder { color: var(--text-muted); }
+
+
+/* Hero: pillola di stato (diventa un riquadro arrotondato quando va a capo su mobile) */
+.hero-pill { border-radius: 999px; }
+@media (max-width: 767.98px) {
+  .hero-pill { border-radius: var(--radius-card); }
+}

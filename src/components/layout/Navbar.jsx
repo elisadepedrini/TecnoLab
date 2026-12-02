@@ -36,17 +36,19 @@ export default function Navbar() {
                 </button>
 
                 <div className="collapse navbar-collapse" id="menu-principale">
-                    <ul className="navbar-nav mx-auto gap-xl-2 my-3 my-xl-0">
+                    <ul className="navbar-nav mx-auto gap-xxl-2 my-3 my-xl-0">
                         {links.map(link => (
                             <li className="nav-item" key={link.href}>
-                                <a className="nav-link nav-main-link label label-lg" href={link.href}>{link.label}</a>
+                                <a className="nav-link nav-main-link label label-lg text-nowrap" href={link.href}>{link.label}</a>
                             </li>
                         ))}
                     </ul>
 
                     <div className="d-flex flex-column flex-sm-row align-items-sm-center gap-3">
-                        <Badge bg="violet" color="var(--rose)" dot pulse>24/7 PRONTO INTERVENTO</Badge>
-                        <Button href="#contatti">RICHIEDI PREVENTIVO</Button>
+                        <span className="d-xl-none d-xxl-inline-flex">
+                            <Badge bg="violet" color="var(--rose)" dot pulse>24/7 PRONTO INTERVENTO</Badge>
+                        </span>
+                        <Button href="#contatti" className="text-nowrap">RICHIEDI PREVENTIVO</Button>
                     </div>
                 </div>
             </div>

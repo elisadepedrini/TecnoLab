@@ -28,7 +28,7 @@ const testimonials = [
 export default function Trust() {
 
     return (
-        <section className="bg-base px-5 py-5" aria-label="Partner e recensioni">
+        <section className="bg-base px-3 px-lg-5 py-5" aria-label="Partner e recensioni">
 
             {/* Partner */}
             <div className="bg-carbon2 px-4 py-4 mb-4" style={{ borderRadius: 'var(--radius-card)' }}>
