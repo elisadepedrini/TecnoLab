@@ -336,3 +336,67 @@ body {
 @media (max-width: 767.98px) {
   .hero-pill { border-radius: var(--radius-card); }
 }
+
+
+/* ===== Mobile ===== */
+
+/* Riepilogo della stima: etichetta sopra il valore su telefono, affiancati da 576px */
+.estimate-row { display: flex; flex-direction: column; }
+.estimate-row dd { font-weight: 600; }
+@media (min-width: 576px) {
+  .estimate-row { flex-direction: row; justify-content: space-between; gap: 1rem; }
+  .estimate-row dd { text-align: right; }
+}
+
+/* Navbar fissa in alto quando c'è il menu hamburger; le ancore non finiscono sotto la barra */
+@media (max-width: 1199.98px) {
+  .nav-main {
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+  }
+  html { scroll-padding-top: 88px; }
+}
+
+/* File di card scorrevoli con il dito su telefono (MetricsStrip, Pillars, recensioni) */
+@media (max-width: 767.98px) {
+  .mobile-scroller {
+    position: relative; /* contiene gli elementi visually-hidden (absolute) delle card, che altrimenti allargano la pagina */
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 1rem;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+    margin-inline: -1rem;
+    padding-inline: 0.25rem;
+  }
+  .mobile-scroller::-webkit-scrollbar { display: none; }
+  .mobile-scroller > * {
+    flex: 0 0 84%;
+    max-width: 84%;
+    scroll-snap-align: start;
+  }
+  .mobile-scroller:focus-visible { outline: 2px solid var(--volt); outline-offset: 2px; }
+}
+
+/* Barra fissa in basso (prezzo del simulatore su telefono) */
+.sticky-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1020;
+  padding: 0.75rem 1rem calc(0.75rem + env(safe-area-inset-bottom));
+  background: rgba(11, 14, 21, 0.96);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-top: 1px solid rgba(255, 229, 0, 0.15);
+  transform: translateY(110%);
+  transition: transform 0.25s ease;
+}
+.sticky-bar.is-visible { transform: translateY(0); }
+
+@media (prefers-reduced-motion: reduce) {
+  .sticky-bar { transition: none; }
+}

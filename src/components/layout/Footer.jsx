@@ -96,7 +96,7 @@ export default function Footer() {
                 <p className="body-xs c-text-p mb-0" style={{ letterSpacing: '0.05em', lineHeight: 1.5 }}>
                     © 2026 TecnoLab Elettrotecnica Dinamica S.r.l. - P.IVA 00000000000. Tutti i diritti riservati.
                 </p>
-                <ul className="list-unstyled d-flex flex-wrap gap-4 body-xs c-text-p mb-0" style={{ letterSpacing: '0.05em' }}>
+                <ul className="list-unstyled d-flex flex-column flex-sm-row flex-wrap gap-2 gap-sm-4 body-xs c-text-p mb-0" style={{ letterSpacing: '0.05em' }}>
                     {legal.map(item => (
                         <li key={item}><a className="footer-link" href="#">{item}</a></li>
                     ))}

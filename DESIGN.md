@@ -38,6 +38,12 @@ colori: usa le variabili e le classi esistenti.
 - Titoli grandi fluidi: `headline-display` `clamp(2.5rem, 8vw, 4.5rem)`, `headline-lg`
   `clamp(1.75rem, 7vw, 3rem)`. Sul desktop restano alla dimensione piena.
 - La pagina non deve mai scorrere in orizzontale, da 360px a 1920px.
+- Mobile (sotto 768px): le file di card si scorrono col dito con `.mobile-scroller` sulla `row`
+  (card all' 84%, la successiva si intravede). La fila ha `position: relative`: gli elementi
+  `visually-hidden` delle card sono `absolute` e senza di essa allargano la pagina.
+- Sotto 1200px la navbar è fissa in alto (`html { scroll-padding-top }` evita che copra i titoli)
+  e il menu si richiude al tocco su un link, scorrendo alla sezione solo a menu chiuso.
+- Coppie etichetta/valore lunghe: `.estimate-row` (impilate su telefono, affiancate da 576px).
 
 ## Effetti
 - Niente box-shadow classiche: glow giallo/arancio sugli hover
@@ -72,7 +78,7 @@ colori: usa le variabili e le classi esistenti.
 - `CheckOption`: checkbox con quadratino volt. Prop `label`, `checked`, `onChange(checked)`.
 - `RangeSlider`: slider a due tratti (min → mid nella prima metà, mid → max nella seconda),
   parte percorsa a gradiente. Prop `id`, `value`, `onChange`, `min`, `mid`, `max`, `step`,
-  `marks`, `valueText`.
+  `marks` (stringhe o `{ label, detail }`: il dettaglio si vede solo da 768px), `valueText`.
 - `FeatureCard`: card `bg-carbon2` con icona in un quadratino `bg-badge2`, titolo e descrizione.
   Prop `icon`, `iconColor`, `title`, `description`.
 - `TestimonialCard`: recensione con stelle volt, citazione e firma (iniziale in un quadratino
@@ -82,6 +88,8 @@ colori: usa le variabili e le classi esistenti.
 - `FormField`: etichetta + campo (`as` `input`/`textarea`) + messaggio di errore collegato con
   `aria-describedby`. Prop `id`, `label`, `type`, `required`, `error`, `className`; le altre
   passano al campo. Stile in `.form-field` (fondo `--carbon-1`, bordo volt al focus, rose in errore).
+- `StickyBar`: barra fissa in fondo allo schermo solo sotto 992px, prop `visible`, `label`;
+  quando è nascosta è `inert`. Usata dal Simulator per tenere il prezzo visibile su telefono.
 - Importi grandi: `.metric-value` + `.price-value` (`min(5rem, 14cqi)`, dentro un `.metric-card`).
 
 ## Sezioni della pagina

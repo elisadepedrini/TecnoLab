@@ -38,7 +38,15 @@ export default function RangeSlider({ id, value, onChange, min, mid, max, step =
             />
             {marks.length > 0 && (
                 <div className="d-flex justify-content-between body-xs c-text-p mt-2">
-                    {marks.map(mark => <span key={mark}>{mark}</span>)}
+                    {marks.map(mark => {
+                        const { label, detail } = typeof mark === 'string' ? { label: mark } : mark;
+                        return (
+                            <span key={label}>
+                                {label}
+                                {detail && <span className="d-none d-md-inline"> {detail}</span>}
+                            </span>
+                        );
+                    })}
                 </div>
             )}
         </div>

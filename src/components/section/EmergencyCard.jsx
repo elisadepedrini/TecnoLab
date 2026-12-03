@@ -42,7 +42,7 @@ export default function EmergencyCard() {
                 certificati intervengono entro 30 minuti per scongiurare danni strutturali e fermi linea.
             </p>
 
-            <div className="d-flex align-items-center gap-2 mt-auto pt-4">
+            <div className="d-flex flex-column flex-sm-row align-items-stretch align-items-sm-center gap-2 mt-auto pt-4">
                 <Button variant="rose" href={`tel:${phone.tel}`} className="flex-grow-1">
                     <Phone size={16} style={{ marginRight: '0.75rem' }} />
                     CHIAMA ORA: {phone.display}

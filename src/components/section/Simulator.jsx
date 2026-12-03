@@ -1,8 +1,9 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import ChoiceTile from '../ui/ChoiceTile'
 import CheckOption from '../ui/CheckOption'
 import RangeSlider from '../ui/RangeSlider'
 import Button from '../ui/Button'
+import StickyBar from '../ui/StickyBar'
 import { types, extras, DETRAZIONE } from '../../data/simulator'
 
 const formatNumber = (value, decimals = 0) =>
@@ -16,6 +17,34 @@ export default function Simulator() {
     const [typeId, setTypeId] = useState('residenziale');
     const [area, setArea] = useState(175);
     const [selectedExtras, setSelectedExtras] = useState(extras.map(extra => extra.id));
+    const [showPriceBar, setShowPriceBar] = useState(false);
+    const configRef = useRef(null);
+    const estimateRef = useRef(null);
+
+    // Barra del prezzo su telefono: visibile mentre si usano le opzioni (pannello nella parte alta dello schermo)
+    // e il riquadro della stima è fuori schermo
+    useEffect(() => {
+        let configActive = false;
+        let estimateOnScreen = false;
+        const update = () => setShowPriceBar(configActive && !estimateOnScreen);
+
+        const configObserver = new IntersectionObserver(([entry]) => {
+            configActive = entry.isIntersecting;
+            update();
+        }, { rootMargin: '0px 0px -45% 0px' });
+        const estimateObserver = new IntersectionObserver(([entry]) => {
+            estimateOnScreen = entry.isIntersecting;
+            update();
+        }, { threshold: 0.25 });
+
+        configObserver.observe(configRef.current);
+        estimateObserver.observe(estimateRef.current);
+
+        return () => {
+            configObserver.disconnect();
+            estimateObserver.disconnect();
+        };
+    }, []);
 
     const type = types.find(t => t.id === typeId);
     const extrasTotal = extras
@@ -50,7 +79,7 @@ export default function Simulator() {
 
                 {/* Configurazione */}
                 <div className="col-12 col-lg-7">
-                    <div className="bg-carbon2 p-4" style={{ borderRadius: 'var(--radius-card)' }}>
+                    <div ref={configRef} className="bg-carbon2 p-4" style={{ borderRadius: 'var(--radius-card)' }}>
 
                         <fieldset className="mb-4">
                             <legend className="label label-md c-text mb-3">1. Tipologia di intervento</legend>
@@ -85,7 +114,11 @@ export default function Simulator() {
                                 mid={500}
                                 max={1500}
                                 valueText={`${area} metri quadri`}
-                                marks={['50 m² (Appartamento)', '500 m² (Villa con parco)', '1500+ m² (Polo industriale)']}
+                                marks={[
+                                    { label: '50 m²', detail: '(Appartamento)' },
+                                    { label: '500 m²', detail: '(Villa con parco)' },
+                                    { label: '1500+ m²', detail: '(Polo industriale)' },
+                                ]}
                             />
                         </div>
 
@@ -108,7 +141,7 @@ export default function Simulator() {
 
                 {/* Stima */}
                 <div className="col-12 col-lg-5">
-                    <div className="metric-card bg-carbon2 p-4" aria-live="polite">
+                    <div id="stima" ref={estimateRef} className="metric-card bg-carbon2 p-4" aria-live="polite">
                         <div className="d-flex justify-content-between align-items-center mb-3">
                             <span className="label label-sm c-volt">Stima ingegneristica rapida</span>
                             <span className="body-xs c-muted">Rev. 2026.04</span>
@@ -122,15 +155,15 @@ export default function Simulator() {
                         <p className="body-xs c-text-p text-end mb-4">*iva incl.</p>
 
                         <dl className="bg-badge2 body-sm px-3 py-3 mb-3" style={{ borderRadius: 'var(--radius)' }}>
-                            <div className="d-flex justify-content-between mb-2">
+                            <div className="estimate-row mb-2">
                                 <dt className="c-text-p fw-normal">Potenza Impegnata Stimata:</dt>
                                 <dd className="c-text mb-0" style={{ fontWeight: 600 }}>{formatNumber(power, 1)} kWp</dd>
                             </div>
-                            <div className="d-flex justify-content-between mb-2">
+                            <div className="estimate-row mb-2">
                                 <dt className="c-text-p fw-normal">Risparmio Energetico Annuo:</dt>
                                 <dd className="c-volt mb-0" style={{ fontWeight: 600 }}>ca. € {formatNumber(saving)} / anno</dd>
                             </div>
-                            <div className="d-flex justify-content-between">
+                            <div className="estimate-row">
                                 <dt className="c-text-p fw-normal">Ammortamento Impianto:</dt>
                                 <dd className="c-peach mb-0" style={{ fontWeight: 600 }}>{formatNumber(payback, 1)} Anni (con detrazioni)</dd>
                             </div>
@@ -145,6 +178,14 @@ export default function Simulator() {
                     </div>
                 </div>
             </div>
+
+            <StickyBar visible={showPriceBar} label="Stima rapida">
+                <span className="d-flex flex-column">
+                    <span className="label label-sm c-text-p">Stima indicativa</span>
+                    <span className="headline-sm c-text">€ {formatNumber(total)}</span>
+                </span>
+                <Button href="#stima" size="sm">Vedi stima</Button>
+            </StickyBar>
         </section>
     )
 }

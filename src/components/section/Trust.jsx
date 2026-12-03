@@ -23,7 +23,7 @@ export default function Trust() {
             </div>
 
             {/* Recensioni */}
-            <div className="row g-4">
+            <div className="row g-4 mobile-scroller" role="region" aria-label="Recensioni, scorri per vederle tutte" tabIndex={0}>
                 {testimonials.map(testimonial => (
                     <div className="col-12 col-lg-4" key={testimonial.name}>
                         <TestimonialCard {...testimonial} />

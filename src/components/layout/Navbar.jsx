@@ -1,9 +1,31 @@
+import { useRef } from 'react'
 import { Menu } from 'lucide-react'
 import Badge from "../ui/Badge";
 import Button from "../ui/Button";
 import { mainLinks as links } from "../../data/navigation";
 
 export default function Navbar() {
+    const togglerRef = useRef(null);
+    const menuRef = useRef(null);
+
+    // Su mobile: al tocco su un link il menu si richiude (Bootstrap non lo fa da solo).
+    // Si scorre alla sezione solo a menu chiuso, altrimenti la navbar che si accorcia sposta la pagina.
+    const closeMenuOnLink = (e) => {
+        const link = e.target.closest('a');
+        const menu = menuRef.current;
+        if (!link || !menu?.classList.contains('show')) return;
+
+        const hash = link.getAttribute('href');
+        const target = hash?.startsWith('#') ? document.querySelector(hash) : null;
+        if (target) {
+            e.preventDefault();
+            menu.addEventListener('hidden.bs.collapse', () => {
+                target.scrollIntoView();
+                history.pushState(null, '', hash);
+            }, { once: true });
+        }
+        togglerRef.current?.click();
+    };
 
     return (
         <nav className="navbar navbar-expand-xl nav-main px-4 py-3" aria-label="Navigazione principale">
@@ -16,6 +38,7 @@ export default function Navbar() {
                 </a>
 
                 <button
+                    ref={togglerRef}
                     className="navbar-toggler border-0 c-text"
                     type="button"
                     data-bs-toggle="collapse"
@@ -27,7 +50,7 @@ export default function Navbar() {
                     <Menu size={24} />
                 </button>
 
-                <div className="collapse navbar-collapse" id="menu-principale">
+                <div className="collapse navbar-collapse" id="menu-principale" ref={menuRef} onClick={closeMenuOnLink}>
                     <ul className="navbar-nav mx-auto gap-xxl-2 my-3 my-xl-0">
                         {links.map(link => (
                             <li className="nav-item" key={link.href}>
