@@ -52,12 +52,24 @@ Il sito è una one-page: i link della navbar e del footer portano alle sezioni c
 - **Numeri sempre dentro le card**: le cifre grandi usano le container query (`cqi`), così si adattano alla larghezza della card senza mai uscirne.
 - **Hover elettrici**: i bottoni si illuminano con un glow giallo, rosa o con un bordo volt, secondo la variante.
 
+## Versione mobile
+
+Il sito è pensato anche per la visita da smartphone, con alcune interazioni dedicate:
+
+- **Navbar sempre a portata di pollice**: sotto i 1200px resta fissa in alto con il menu hamburger. Al tocco su un link il menu si richiude e la pagina scorre alla sezione, senza che il titolo finisca sotto la barra.
+- **Prezzo sempre visibile nel simulatore**: mentre si scelgono tipologia, metratura e dotazioni, una barra fissa in fondo allo schermo mostra la stima aggiornata in tempo reale, con il bottone "Vedi stima". Sparisce quando il riquadro della stima è sullo schermo o si esce dal simulatore.
+- **Card da scorrere col dito**: metriche, pilastri e recensioni diventano una fila orizzontale con aggancio (scroll snap); la card successiva si intravede a destra. Così la pagina resta più corta e i contatori partono quando si scorre la loro card.
+- **Chiamata diretta**: il numero di emergenza nella card dedicata e nel footer si chiama con un tocco; "Copia numero" lo copia negli appunti.
+- **Layout ripensato per lo schermo stretto**: bottoni a tutta larghezza uno sotto l'altro, etichette dello slider abbreviate, voci della stima con l'etichetta sopra il valore.
+- **Barra del browser scura**: il `theme-color` colora l'interfaccia del browser con il colore di sfondo del sito.
+
 ## Accessibilità e responsive
 
 - Tutte le animazioni rispettano `prefers-reduced-motion`: con il movimento ridotto i contatori mostrano subito il valore finale e il LED resta fermo.
 - I controlli del simulatore sono veri radio button, checkbox e slider, utilizzabili anche da tastiera, con un contorno volt visibile al focus.
 - I campi dei moduli hanno etichette collegate e messaggi di errore letti dai lettori di schermo.
-- Il layout si adatta da 360px a 1920px senza scorrimento orizzontale; i titoli grandi hanno una dimensione fluida.
+- Il layout si adatta da 320px a 1920px senza scorrimento orizzontale; i titoli grandi hanno una dimensione fluida.
+- Le file di card scorrevoli si possono usare anche da tastiera, e la barra del prezzo, quando è nascosta, viene ignorata da tastiera e lettori di schermo.
 
 ## Struttura del progetto
 
